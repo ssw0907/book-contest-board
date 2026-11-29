@@ -48,27 +48,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202609020019",
-      "category": "독후감",
-      "title": "2026 한 권의 책 전국 독후감 공모전",
-      "organizer": "정읍시립도서관",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-08-24",
-      "endDate": "2026-10-30",
-      "bookRequirement": "지정도서",
-      "prize": "상금+상품(총상금 : 290만원 / 1위 : 50만원 / 상장 )",
-      "url": "http://lib.jeongeup.go.kr/board/board.do?PID=0501&action=Read&idx=11216&searchType=all&searchText=&page=1",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-01",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202602240031",
       "category": "문학작품",
       "title": "2027년 상상인 신춘문예 공모",
@@ -1823,26 +1802,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "wv-111789",
-      "category": "문학작품",
-      "title": "2026 부산 국제 한국디카시 공모전",
-      "organizer": "KIT. 경남정보대학교 부산앵커센터 글로벌 디카시 연구소",
-      "target": [
-        "일반"
-      ],
-      "region": "부산",
-      "startDate": "2026-10-06",
-      "endDate": "2026-10-30",
-      "genres": [
-        "시"
-      ],
-      "prize": "1등 500만원 / 총 상금 1천만원이하",
-      "url": "https://www.kit.ac.kr/life/notice/campus?id=170371&command=read",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "wv-111739",
       "category": "문학작품",
       "title": "제1회 꿈꾸미닷컴 꿈 수필 공모전",
@@ -2022,71 +1981,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "wv-110421",
-      "category": "문학작품",
-      "title": "제5회 통영 동피랑문학상 공모",
-      "organizer": "동피랑문학상 운영위원회",
-      "target": [
-        "일반"
-      ],
-      "region": "경남",
-      "startDate": "2026-09-01",
-      "endDate": "2026-10-30",
-      "genres": [
-        "시",
-        "수필"
-      ],
-      "prize": "1등 200만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/jinjunamgangmundan/bD2t/6",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
-      "id": "wv-109979",
-      "category": "문학작품",
-      "title": "[전북시조시인협회] 2026년 젊은 시조 작가상 공모",
-      "organizer": "전북시조시인협회",
-      "target": [
-        "일반"
-      ],
-      "region": "전북",
-      "startDate": "2026-08-10",
-      "endDate": "2026-10-30",
-      "genres": [
-        "시"
-      ],
-      "prize": "1등 50만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/jeonbuksijo2022/bkYu/173",
-      "source": "위비티",
-      "addedAt": "2026-11-27",
-      "updatedAt": "2026-11-27"
-    },
-    {
-      "id": "wv-109885",
-      "category": "문학작품",
-      "title": "2026년 제1회 히말라야 문예대전 작품 공모",
-      "organizer": "NGO 사단법인 나마스떼코리아",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "대전",
-      "startDate": "2026-08-01",
-      "endDate": "2026-10-30",
-      "genres": [
-        "시",
-        "수필"
-      ],
-      "prize": "1등 200만원 / 총 상금 1천만원이하",
-      "url": "https://namastekorea.net/?page_id=196&mod=document&uid=2163",
-      "source": "위비티",
-      "addedAt": "2026-11-27",
-      "updatedAt": "2026-11-27"
-    },
-    {
       "id": "wv-109884",
       "category": "문학작품",
       "title": "제15회 제주4·3평화문학상 공모",
@@ -2105,28 +1999,6 @@
       ],
       "prize": "1등 5,000만원 / 총 상금 5천만원이상",
       "url": "https://jeju43peace.or.kr/kor/BBSMSTR_000000000001/8079/view.do",
-      "source": "위비티",
-      "addedAt": "2026-11-27",
-      "updatedAt": "2026-11-27"
-    },
-    {
-      "id": "wv-109670",
-      "category": "문학작품",
-      "title": "2026년 제9회 아산문학상 전국공모 및 제4회 아산향토문학상 공모",
-      "organizer": "한국문인협회 아산지부",
-      "target": [
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-08-03",
-      "endDate": "2026-10-30",
-      "genres": [
-        "시",
-        "수필",
-        "소설"
-      ],
-      "prize": "1등 200만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/readasan/kXj7/26",
       "source": "위비티",
       "addedAt": "2026-11-27",
       "updatedAt": "2026-11-27"
