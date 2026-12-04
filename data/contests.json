@@ -72,6 +72,49 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612040035",
+      "category": "문학작품",
+      "title": "캐릭터챗 시나리오 공모전",
+      "organizer": "gling",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-23",
+      "genres": [
+        "희곡·시나리오"
+      ],
+      "prize": "상금(총상금 : 300만원 / 1위 : 100만원)",
+      "url": "http://chat.gling.co.kr/benefits/events/545df31f-7766-4ec9-8485-153fcb0efe2e",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "ck-202611260019",
+      "category": "문학작품",
+      "title": "2027 K-디카시저널 디카시 신춘문예",
+      "organizer": "K-디카시저널",
+      "target": [
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-30",
+      "genres": [
+        "시"
+      ],
+      "prize": "상금(총상금 : 300만원 / 1위 : 300만원)",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611260019",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
+    },
+    {
       "id": "ck-202612020002",
       "category": "문학작품",
       "title": "GoodNovel 시리즈 웹소설 공모전 ⎹ 영감 버스: 첫 번째 정류장【사랑 갈아타겠습니다！】",
@@ -977,29 +1020,6 @@
       "source": "위비티",
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-02"
-    },
-    {
-      "id": "wv-112550",
-      "category": "문학작품",
-      "title": "2027 K-디카시저널 디카시 신춘문예",
-      "organizer": "K-디카시저널",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-30",
-      "genres": [
-        "시"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/dicapoemjournal",
-      "source": "위비티",
-      "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-26"
     },
     {
       "id": "wv-112542",
