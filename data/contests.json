@@ -517,26 +517,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202610220008",
-      "category": "문학작품",
-      "title": "제26회 국립순천대학교 청소년 문예백일장 개최",
-      "organizer": "국립순천대학교 문예창작학전공",
-      "target": [
-        "고등"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-19",
-      "endDate": "2026-11-04",
-      "genres": [
-        "시"
-      ],
-      "prize": "상금+상품(총상금 : 150만원 / 1위 : 50만원 / 상장 및 상품 )",
-      "url": "http://www.scnu.ac.kr/munchang/na/ntt/selectNttInfo.do?nttSn=281322097&mi=9526&currPage=1",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202610200060",
       "category": "문학작품",
       "title": "『우리글』 2026년 하반기호 우리글문학상 및 신인문학상 작품 공모",
@@ -1137,30 +1117,6 @@
       "updatedAt": "2026-11-14"
     },
     {
-      "id": "wv-112178",
-      "category": "문학작품",
-      "title": "2027년 경향신문 신춘문예",
-      "organizer": "경향신문",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-04",
-      "genres": [
-        "시",
-        "소설"
-      ],
-      "prize": "1등 500만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.khan.co.kr/article/202611060600061",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
-    },
-    {
       "id": "wv-112061",
       "category": "문학작품",
       "title": "제23회 세계문학상",
@@ -1453,6 +1409,30 @@
       ],
       "prize": "1등 50만원 / 총 상금 1천만원이하",
       "url": "http://injeculture.org/bbs/board.php?bo_table=sub6_1&wr_id=171",
+      "source": "위비티",
+      "addedAt": "2026-11-10",
+      "updatedAt": "2026-11-10"
+    },
+    {
+      "id": "wv-112178",
+      "category": "문학작품",
+      "title": "2027년 경향신문 신춘문예",
+      "organizer": "경향신문",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-04",
+      "genres": [
+        "시",
+        "소설"
+      ],
+      "prize": "1등 500만원 / 총 상금 3천만원~1천만원",
+      "url": "https://www.khan.co.kr/article/202611060600061",
       "source": "위비티",
       "addedAt": "2026-11-10",
       "updatedAt": "2026-11-10"
@@ -1887,51 +1867,6 @@
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "wv-110883",
-      "category": "문학작품",
-      "title": "제28회 의정부전국문학공모전",
-      "organizer": "한국문인협회 의정부지부",
-      "target": [
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-13",
-      "endDate": "2026-11-13",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 20만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/21munin/4vtv/121",
-      "source": "위비티",
-      "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-04"
-    },
-    {
-      "id": "wv-110561",
-      "category": "문학작품",
-      "title": "제25회 대산대학문학상 공모",
-      "organizer": "대산문화재단",
-      "target": [
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-09-01",
-      "endDate": "2026-11-06",
-      "genres": [
-        "시",
-        "소설",
-        "동화",
-        "희곡·시나리오"
-      ],
-      "prize": "1등 700만원 / 총 상금 1천만원이하",
-      "url": "https://www.daesan.or.kr/daesan-award/2026/university/index.html",
-      "source": "위비티",
-      "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-04"
     }
   ]
 }
