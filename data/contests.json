@@ -446,29 +446,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202610220014",
-      "category": "문학작품",
-      "title": "「초량천~산복도로」 스토리텔링 공모전",
-      "organizer": "부산광역시",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "부산",
-      "startDate": "2026-10-26",
-      "endDate": "2026-11-06",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "상금+상품(총상금 : 500만원 / 1위 : 300만원 / 상장 )",
-      "url": "http://modu.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=b92b6f1180424f70a1cd4f4b382a8209&pagetype=bbs&search_result=&search_result_cnddt=&epilogue_bgnde=&epilogue_endde=&date_range=all&epilogue_bgnde_cnddt=&epilogue_endde_cnddt=&date_r",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202610270037",
       "category": "문학작품",
       "title": "제39회 무등일보 신춘문예",
@@ -954,6 +931,31 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-112749",
+      "category": "문학작품",
+      "title": "제03회 문예지 시울 원고 공모전",
+      "organizer": "문화출판 더하다",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2027-01-01",
+      "endDate": "2027-04-30",
+      "genres": [
+        "시",
+        "수필",
+        "소설"
+      ],
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://blog.naver.com/thehada24/224505437153",
+      "source": "위비티",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
       "id": "wv-112687",
       "category": "문학작품",
       "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
@@ -1138,29 +1140,6 @@
       "source": "위비티",
       "addedAt": "2026-11-04",
       "updatedAt": "2026-11-04"
-    },
-    {
-      "id": "wv-112050",
-      "category": "문학작품",
-      "title": "제18회 손바닥문학상",
-      "organizer": "한겨레21",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-30",
-      "endDate": "2026-12-06",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "https://h21.hani.co.kr/arti/culture/culture_general/60107.html",
-      "source": "위비티",
-      "addedAt": "2026-11-03",
-      "updatedAt": "2026-11-03"
     },
     {
       "id": "wv-111917",
@@ -1655,6 +1634,29 @@
       "source": "위비티",
       "addedAt": "2026-11-10",
       "updatedAt": "2026-11-10"
+    },
+    {
+      "id": "wv-112050",
+      "category": "문학작품",
+      "title": "제18회 손바닥문학상",
+      "organizer": "한겨레21",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-10-30",
+      "endDate": "2026-12-06",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 300만원 / 총 상금 1천만원이하",
+      "url": "https://h21.hani.co.kr/arti/culture/culture_general/60107.html",
+      "source": "위비티",
+      "addedAt": "2026-11-03",
+      "updatedAt": "2026-11-03"
     },
     {
       "id": "wv-111860",
