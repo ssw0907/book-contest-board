@@ -912,30 +912,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202609030025",
-      "category": "문학작품",
-      "title": "2026 전국 민촌백일장",
-      "organizer": "한국문인협회천안지부",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-09-01",
-      "endDate": "2026-11-08",
-      "genres": [
-        "시",
-        "수필"
-      ],
-      "prize": "상금(총상금 : 350만원 / 1위 : 50만원)",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202609030025",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202609020053",
       "category": "문학작품",
       "title": "2026 GoodNovel 웹소설 공모전 《금단의 사랑》",
@@ -1002,6 +978,26 @@
       "source": "위비티",
       "addedAt": "2026-12-07",
       "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "wv-112725",
+      "category": "문학작품",
+      "title": "투데이신문 제12회 직장인 신춘문예 작품 공모",
+      "organizer": "투데이신문",
+      "target": [
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-01",
+      "endDate": "2027-02-01",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 300만원 / 총 상금 1천만원이하",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131434",
+      "source": "위비티",
+      "addedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     },
     {
       "id": "wv-112687",
@@ -1163,29 +1159,6 @@
       "source": "위비티",
       "addedAt": "2026-11-04",
       "updatedAt": "2026-11-04"
-    },
-    {
-      "id": "wv-111917",
-      "category": "문학작품",
-      "title": "2027 매일신춘문예 공모",
-      "organizer": "매일신문사",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-28",
-      "endDate": "2026-12-08",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 700만원 / 총 상금 5천만원~3천만원",
-      "url": "https://www.imaeil.com/page/view/2026102614510994469",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
     },
     {
       "id": "wv-111856",
@@ -1680,6 +1653,29 @@
       "source": "위비티",
       "addedAt": "2026-11-03",
       "updatedAt": "2026-11-03"
+    },
+    {
+      "id": "wv-111917",
+      "category": "문학작품",
+      "title": "2027 매일신춘문예 공모",
+      "organizer": "매일신문사",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-10-28",
+      "endDate": "2026-12-08",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 700만원 / 총 상금 5천만원~3천만원",
+      "url": "https://www.imaeil.com/page/view/2026102614510994469",
+      "source": "위비티",
+      "addedAt": "2026-11-02",
+      "updatedAt": "2026-11-02"
     },
     {
       "id": "wv-111860",
