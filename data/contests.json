@@ -72,6 +72,29 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612020007",
+      "category": "문학작품",
+      "title": "2027 문학동아 신인상 공모",
+      "organizer": "문학동아, 뉴스에디션",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "genres": [
+        "수필"
+      ],
+      "prize": "작가활동 지원 외",
+      "url": "http://newsedition.kr/news/view.php?no=830",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
+    {
       "id": "ck-202611270034",
       "category": "문학작품",
       "title": "2027년 SBS문화재단 극본공모",
@@ -1002,7 +1025,7 @@
     {
       "id": "wv-112687",
       "category": "문학작품",
-      "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+      "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전 (내용수정)",
       "organizer": "개똥이네 놀이터 / 보리출판사",
       "target": [
         "초등",
@@ -1020,7 +1043,7 @@
       "url": "https://blog.boribook.com/blogs/1001",
       "source": "위비티",
       "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-04"
+      "updatedAt": "2026-12-10"
     },
     {
       "id": "wv-112542",
