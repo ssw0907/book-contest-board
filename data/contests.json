@@ -660,29 +660,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202610070021",
-      "category": "문학작품",
-      "title": "서울 SEOUL 디카시 공모대전",
-      "organizer": "한국디카시인협회 서울 북부지회",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "서울",
-      "startDate": "2026-10-10",
-      "endDate": "2026-11-10",
-      "genres": [
-        "시"
-      ],
-      "prize": "상금+상품(총상금 : 1,000만원 / 1위 : 500만원 / 상장 )",
-      "url": "http://cafe.daum.net/.dicapoemjournal",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202610120035",
       "category": "문학작품",
       "title": "제2회 블루카이트 창작 영어 글쓰기 대회",
@@ -978,6 +955,29 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-112840",
+      "category": "문학작품",
+      "title": "계란공룡 동화 리메이크 스토리 공모전",
+      "organizer": "계란공룡",
+      "target": [
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-15",
+      "genres": [
+        "시",
+        "동화"
+      ],
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://www.eggdino.site/",
+      "source": "위비티",
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
       "id": "wv-112749",
       "category": "문학작품",
       "title": "제03회 문예지 시울 원고 공모전",
@@ -1114,30 +1114,6 @@
       "updatedAt": "2026-11-17"
     },
     {
-      "id": "wv-112286",
-      "category": "문학작품",
-      "title": "2027 광주일보 신춘문예",
-      "organizer": "광주일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-13",
-      "endDate": "2026-12-10",
-      "genres": [
-        "소설",
-        "동화"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "http://www.kwangju.co.kr/article.php?aid=1794495600805330026",
-      "source": "위비티",
-      "addedAt": "2026-11-14",
-      "updatedAt": "2026-11-14"
-    },
-    {
       "id": "wv-112284",
       "category": "문학작품",
       "title": "2027 전북도민일보 신춘문예 공모",
@@ -1159,29 +1135,6 @@
       "source": "위비티",
       "addedAt": "2026-11-14",
       "updatedAt": "2026-11-14"
-    },
-    {
-      "id": "wv-112061",
-      "category": "문학작품",
-      "title": "제23회 세계문학상",
-      "organizer": "세계일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-01",
-      "endDate": "2026-12-10",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 5,000만원 / 총 상금 5천만원이상",
-      "url": "https://munhak.segye.com/guideline",
-      "source": "위비티",
-      "addedAt": "2026-11-04",
-      "updatedAt": "2026-11-04"
     },
     {
       "id": "wv-111856",
@@ -1343,6 +1296,30 @@
       ],
       "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
       "url": "https://www.nongmin.com/article/20261102500603",
+      "source": "위비티",
+      "addedAt": "2026-11-14",
+      "updatedAt": "2026-11-14"
+    },
+    {
+      "id": "wv-112286",
+      "category": "문학작품",
+      "title": "2027 광주일보 신춘문예",
+      "organizer": "광주일보",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-13",
+      "endDate": "2026-12-10",
+      "genres": [
+        "소설",
+        "동화"
+      ],
+      "prize": "1등 300만원 / 총 상금 1천만원이하",
+      "url": "http://www.kwangju.co.kr/article.php?aid=1794495600805330026",
       "source": "위비티",
       "addedAt": "2026-11-14",
       "updatedAt": "2026-11-14"
@@ -1606,6 +1583,29 @@
       "source": "위비티",
       "addedAt": "2026-11-04",
       "updatedAt": "2026-11-10"
+    },
+    {
+      "id": "wv-112061",
+      "category": "문학작품",
+      "title": "제23회 세계문학상",
+      "organizer": "세계일보",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-10",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 5,000만원 / 총 상금 5천만원이상",
+      "url": "https://munhak.segye.com/guideline",
+      "source": "위비티",
+      "addedAt": "2026-11-04",
+      "updatedAt": "2026-11-04"
     },
     {
       "id": "wv-112059",
