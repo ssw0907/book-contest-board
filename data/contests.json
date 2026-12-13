@@ -48,6 +48,24 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "wv-112645",
+      "category": "독후감",
+      "title": "숲속동화문학회 제15회 전국어린이독후감 쓰기 대회",
+      "organizer": "숲속동화문학회",
+      "target": [
+        "초등"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-20",
+      "bookRequirement": "자유",
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://cafe.daum.net/chorokiya/eB5/510",
+      "source": "위비티",
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
       "id": "ck-202602240031",
       "category": "문학작품",
       "title": "2027년 상상인 신춘문예 공모",
@@ -1603,27 +1621,6 @@
       ],
       "prize": "1등 5,000만원 / 총 상금 5천만원이상",
       "url": "https://munhak.segye.com/guideline",
-      "source": "위비티",
-      "addedAt": "2026-11-04",
-      "updatedAt": "2026-11-04"
-    },
-    {
-      "id": "wv-112059",
-      "category": "문학작품",
-      "title": "2026 강원일보 시니어문학상",
-      "organizer": "강원일보",
-      "target": [
-        "일반"
-      ],
-      "region": "강원",
-      "startDate": "2026-10-15",
-      "endDate": "2026-11-12",
-      "genres": [
-        "시",
-        "수필"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "https://www.kwnews.co.kr/article/20261014500254",
       "source": "위비티",
       "addedAt": "2026-11-04",
       "updatedAt": "2026-11-04"
