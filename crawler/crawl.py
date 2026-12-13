@@ -48,7 +48,21 @@ BOOK_REPORT = "독후감"
 LITERATURE = "문학작품"
 
 # 제목에 이 단어 중 하나가 있어야 독후감 공모전으로 봅니다.
-TITLE_KEYWORDS = re.compile(r"독후감|독서\s*감상|독후\s*감상|서평|독서왕|독후\s*활동")
+TITLE_KEYWORDS = re.compile(
+    r"독후감|독서\s*감상|독후\s*감상|서평|독서왕|독후\s*활동|독서\s*(편지|일기|에세이|글쓰기)|책\s*편지"
+)
+
+# '서평' 검색에는 출판사의 서평단·체험단 모집 글이 많이 섞여 있어 제목으로 뺍니다.
+TITLE_EXCLUDE = re.compile(r"서평단|체험단|서포터즈|리뷰어")
+
+
+def is_book_report(title):
+    return bool(TITLE_KEYWORDS.search(title)) and not TITLE_EXCLUDE.search(title)
+
+
+# 사이트 검색어. 검색 결과는 위 TITLE_KEYWORDS로 다시 거르므로 넓게 잡아도 됩니다.
+# '독서'는 '독서편지', '독서감상문'처럼 '독후감'이 없는 제목을 찾기 위한 것입니다.
+SEARCH_WORDS = ["독후감", "독서", "서평"]
 
 # 사이트의 문학 분류에는 우수사례·수기·입주작가 모집처럼 문학작품 공모가 아닌 글도 섞여 있습니다.
 # 제목에 INCLUDE 단어가 있고 EXCLUDE 단어가 없어야 문학작품 공모전으로 봅니다.
@@ -153,6 +167,13 @@ def is_same_contest(a, b):
     ratio = SequenceMatcher(None, a[0], b[0]).ratio()
     if a[1] and a[1] == b[1] and same_organizer(a[2], b[2]):
         return ratio >= 0.5
+    # 제목 비교 때 '제14회'·'2026'을 지우므로 매년 열리는 공모전은 작년 회차와 제목이 같아집니다.
+    # 마감일이 두 달 넘게 차이 나면 다른 회차로 봅니다.
+    try:
+        if abs((date.fromisoformat(a[1]) - date.fromisoformat(b[1])).days) > 60:
+            return False
+    except (TypeError, ValueError):  # 직접 입력 항목의 날짜가 비었거나 잘못된 경우
+        pass
     return ratio >= 0.9
 
 
@@ -218,6 +239,17 @@ def guess_targets(target_text, body):
     if re.search(r"누구나|제한\s*없|전\s*국민", text):
         return list(TARGETS)
     return []
+
+
+def guess_targets_fallback(title):
+    """
+    본문이 이미지뿐이라 대상을 못 찾은 독후감 공모전용. 건너뛰면 화면에서 빠지므로
+    제목으로 추정하고, 제목에도 없으면 모든 대상에 보이게 둡니다(카드의 원문 링크로 확인).
+    """
+    if re.search(r"여성|성인|대학|직장|시니어|어르신|일반", title):
+        return ["일반"]
+    found = targets_named_in(title)
+    return found or list(TARGETS)
 
 
 def targets_named_in(text):
@@ -307,41 +339,45 @@ def make_item(id_, title, organizer, targets, region, start, end, category, body
 
 def crawl_contestkorea():
     base = "https://www.contestkorea.com/sub/"
-    word = quote("독후감")
     items = []
-    for page in range(1, MAX_PAGES + 1):
-        url = f"{base}list.php?int_gbn=1&Txt_bcode=&Txt_key=all&Txt_word={word}&page={page}"
-        soup = get_soup(url)
-        rows = soup.select(".list_style_2 > ul > li")
-        if not rows:
-            break
-        too_old = False
-        for li in rows:
-            a = li.select_one(".title a")
-            title_el = li.select_one(".title .txt")
-            if not a or not title_el:
-                continue
-            title = clean(title_el.get_text())
-            m = re.search(r"str_no=(\d+)", a.get("href", ""))
-            if not m or not TITLE_KEYWORDS.search(title):
-                continue
-            str_no = m.group(1)
-            try:
-                posted = datetime.strptime(str_no[:8], "%Y%m%d").date()
-                if (TODAY - posted).days > MAX_POST_AGE_DAYS:
-                    too_old = True
+    seen = set()  # 여러 검색어에 같은 공모전이 나오므로 한 번만 읽습니다.
+    for word in SEARCH_WORDS:
+        for page in range(1, MAX_PAGES + 1):
+            url = f"{base}list.php?int_gbn=1&Txt_bcode=&Txt_key=all&Txt_word={quote(word)}&page={page}"
+            soup = get_soup(url)
+            rows = soup.select(".list_style_2 > ul > li")
+            if not rows:
+                break
+            too_old = False
+            for li in rows:
+                a = li.select_one(".title a")
+                title_el = li.select_one(".title .txt")
+                if not a or not title_el:
                     continue
-            except ValueError:
-                pass
-            try:
-                item = contestkorea_detail(urljoin(base, a["href"]), str_no, title)
-            except Exception as e:  # 한 건 실패는 건너뜀
-                print(f"  [공모전코리아] {title} 상세 읽기 실패: {e}")
-                continue
-            if item:
-                items.append(item)
-        if too_old:
-            break
+                title = clean(title_el.get_text())
+                m = re.search(r"str_no=(\d+)", a.get("href", ""))
+                if not m or not is_book_report(title):
+                    continue
+                str_no = m.group(1)
+                try:
+                    posted = datetime.strptime(str_no[:8], "%Y%m%d").date()
+                    if (TODAY - posted).days > MAX_POST_AGE_DAYS:
+                        too_old = True
+                        continue
+                except ValueError:
+                    pass
+                if str_no in seen:
+                    continue
+                seen.add(str_no)
+                try:
+                    item = contestkorea_detail(urljoin(base, a["href"]), str_no, title)
+                except Exception as e:  # 한 건 실패는 건너뜀
+                    print(f"  [공모전코리아] {title} 상세 읽기 실패: {e}")
+                    continue
+                if item:
+                    items.append(item)
+            if too_old:
+                break
     return items
 
 
@@ -408,6 +444,9 @@ def contestkorea_detail(url, str_no, title, category=BOOK_REPORT):
         targets = guess_literature_targets(target_text, body)
     else:
         targets = guess_targets(target_text, body)
+        if not targets:
+            targets = guess_targets_fallback(title)
+            print(f"  [공모전코리아] {title}: 본문에서 대상을 못 찾아 제목으로 추정 → {','.join(targets)}")
     if not targets:
         print(f"  [공모전코리아] {title}: 대상을 알 수 없어 건너뜀")
         return None
@@ -422,31 +461,31 @@ def contestkorea_detail(url, str_no, title, category=BOOK_REPORT):
 
 def crawl_wevity():
     base = "https://www.wevity.com/index.php"
-    word = quote("독후감")
     items = []
     seen = set()
-    for page in range(1, MAX_PAGES + 1):
-        soup = get_soup(f"{base}?c=find&s=1&sp=name&sw={word}&gp={page}")
-        found_any = False
-        for a in soup.select("ul.list li .tit a"):
-            m = re.search(r"ix=(\d+)", a.get("href", ""))
-            title = clean(a.find(string=True, recursive=False) or a.get_text())
-            if not m:
-                continue
-            found_any = True
-            ix = m.group(1)
-            if ix in seen or not TITLE_KEYWORDS.search(title):
-                continue
-            seen.add(ix)
-            try:
-                item = wevity_detail(f"{base}?c=find&s=1&gbn=view&ix={ix}", ix, title)
-            except Exception as e:
-                print(f"  [위비티] {title} 상세 읽기 실패: {e}")
-                continue
-            if item:
-                items.append(item)
-        if not found_any:
-            break
+    for word in SEARCH_WORDS:
+        for page in range(1, MAX_PAGES + 1):
+            soup = get_soup(f"{base}?c=find&s=1&sp=name&sw={quote(word)}&gp={page}")
+            found_any = False
+            for a in soup.select("ul.list li .tit a"):
+                m = re.search(r"ix=(\d+)", a.get("href", ""))
+                title = clean(a.find(string=True, recursive=False) or a.get_text())
+                if not m:
+                    continue
+                found_any = True
+                ix = m.group(1)
+                if ix in seen or not is_book_report(title):
+                    continue
+                seen.add(ix)
+                try:
+                    item = wevity_detail(f"{base}?c=find&s=1&gbn=view&ix={ix}", ix, title)
+                except Exception as e:
+                    print(f"  [위비티] {title} 상세 읽기 실패: {e}")
+                    continue
+                if item:
+                    items.append(item)
+            if not found_any:
+                break
     return items
 
 
@@ -524,6 +563,9 @@ def wevity_detail(url, ix, title, category=BOOK_REPORT):
         targets = guess_literature_targets(text_of("응모대상"), body)
     else:
         targets = guess_targets(text_of("응모대상"), body[:600])
+        if not targets:
+            targets = guess_targets_fallback(title)
+            print(f"  [위비티] {title}: 본문에서 대상을 못 찾아 제목으로 추정 → {','.join(targets)}")
     if not targets:
         print(f"  [위비티] {title}: 대상을 알 수 없어 건너뜀")
         return None
@@ -586,6 +628,11 @@ def main():
     if crawled:
         manual = [c for c in manual if c.get("source") != "예시 데이터"]
 
+    # 오래전에 마감됐거나 날짜가 뒤바뀐 항목 제거.
+    # 중복 제거보다 먼저 해야, 지워질 작년 회차가 올해 회차를 중복으로 밀어내지 않습니다.
+    cutoff = (TODAY - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
+    crawled = [c for c in crawled if c["endDate"] >= cutoff and c["startDate"] <= c["endDate"]]
+
     # 중복 제거: 사람이 넣은 항목 > 공모전코리아 > 위비티 순서로 우선
     taken = [(norm_title(c["title"]), c.get("endDate"), norm_organizer(c.get("organizer"))) for c in manual]
     merged = []
@@ -595,10 +642,6 @@ def main():
             continue
         taken.append(key)
         merged.append(c)
-
-    # 오래전에 마감됐거나 날짜가 뒤바뀐 항목 제거
-    cutoff = (TODAY - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
-    merged = [c for c in merged if c["endDate"] >= cutoff and c["startDate"] <= c["endDate"]]
 
     # 처음 수집한 날(addedAt)은 그대로 두고, 내용이 그대로면 예전 updatedAt도 유지 (매일 불필요한 변경이 생기지 않게)
     old_by_id = {c["id"]: c for c in old_crawled}
