@@ -90,6 +90,27 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612040009",
+      "category": "문학작품",
+      "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
+      "organizer": "키위웹툰",
+      "target": [
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-02",
+      "endDate": "2027-02-28",
+      "genres": [
+        "소설"
+      ],
+      "prize": "정식연재 계약 및 수익 배분 외",
+      "url": "http://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
       "id": "ck-202612020007",
       "category": "문학작품",
       "title": "2027 문학동아 신인상 공모",
@@ -996,6 +1017,29 @@
       "updatedAt": "2026-12-11"
     },
     {
+      "id": "wv-112811",
+      "category": "문학작품",
+      "title": "제7회 계간 파란 신인상 공모",
+      "organizer": "계간 파란",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-29",
+      "endDate": "2027-01-10",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 300만원 / 총 상금 1천만원이하",
+      "url": "https://cafe.daum.net/bookparan2015/ko3X/43",
+      "source": "위비티",
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
       "id": "wv-112749",
       "category": "문학작품",
       "title": "제03회 문예지 시울 원고 공모전",
@@ -1087,26 +1131,6 @@
       "updatedAt": "2026-11-27"
     },
     {
-      "id": "wv-112305",
-      "category": "문학작품",
-      "title": "2027 한라일보 신춘문예 공모",
-      "organizer": "한라일보",
-      "target": [
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-12",
-      "endDate": "2026-12-11",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "https://www.ihalla.com/read.php3?aid=1794470810792739012",
-      "source": "위비티",
-      "addedAt": "2026-11-17",
-      "updatedAt": "2026-11-17"
-    },
-    {
       "id": "wv-112300",
       "category": "문학작품",
       "title": "제5회 진주남강청소년문학상 현상 공모",
@@ -1130,29 +1154,6 @@
       "source": "위비티",
       "addedAt": "2026-11-17",
       "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "wv-112284",
-      "category": "문학작품",
-      "title": "2027 전북도민일보 신춘문예 공모",
-      "organizer": "전북도민일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-12",
-      "endDate": "2026-12-12",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 250만원 / 총 상금 1천만원이하",
-      "url": "https://www.domin.co.kr/news/articleView.html?idxno=1575199&sc_section_code=S1N13",
-      "source": "위비티",
-      "addedAt": "2026-11-14",
-      "updatedAt": "2026-11-14"
     },
     {
       "id": "wv-111856",
@@ -1319,6 +1320,26 @@
       "updatedAt": "2026-11-14"
     },
     {
+      "id": "wv-112305",
+      "category": "문학작품",
+      "title": "2027 한라일보 신춘문예 공모",
+      "organizer": "한라일보",
+      "target": [
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-12",
+      "endDate": "2026-12-11",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 300만원 / 총 상금 1천만원이하",
+      "url": "https://www.ihalla.com/read.php3?aid=1794470810792739012",
+      "source": "위비티",
+      "addedAt": "2026-11-17",
+      "updatedAt": "2026-11-17"
+    },
+    {
       "id": "wv-112286",
       "category": "문학작품",
       "title": "2027 광주일보 신춘문예",
@@ -1343,24 +1364,27 @@
       "updatedAt": "2026-11-14"
     },
     {
-      "id": "wv-112228",
+      "id": "wv-112284",
       "category": "문학작품",
-      "title": "2026 전북학생 문학상 공모전",
-      "organizer": "전북특별자치도교육청",
+      "title": "2027 전북도민일보 신춘문예 공모",
+      "organizer": "전북도민일보",
       "target": [
+        "초등",
+        "중등",
+        "고등",
         "일반"
       ],
-      "region": "전북",
-      "startDate": "2026-11-09",
-      "endDate": "2026-11-13",
+      "region": "전국",
+      "startDate": "2026-11-12",
+      "endDate": "2026-12-12",
       "genres": [
         "원문 참고"
       ],
-      "prize": "총 상금 다양한 혜택",
-      "url": "https://www.jbe.go.kr/board/view.jbe?menuCd=DOM_000000103001000000&boardId=BBS_0000002&dataSid=1184830",
+      "prize": "1등 250만원 / 총 상금 1천만원이하",
+      "url": "https://www.domin.co.kr/news/articleView.html?idxno=1575199&sc_section_code=S1N13",
       "source": "위비티",
-      "addedAt": "2026-11-12",
-      "updatedAt": "2026-11-12"
+      "addedAt": "2026-11-14",
+      "updatedAt": "2026-11-14"
     },
     {
       "id": "wv-112216",
@@ -1786,29 +1810,6 @@
       ],
       "prize": "총 상금 1천만원이하",
       "url": "https://ggumggumi.com/contest",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
-      "id": "wv-111645",
-      "category": "문학작품",
-      "title": "2026 함안복합문학관 디카시 공모전",
-      "organizer": "함안복합문학관",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "경남",
-      "startDate": "2026-10-15",
-      "endDate": "2026-11-13",
-      "genres": [
-        "시"
-      ],
-      "prize": "총 상금 다양한 혜택",
-      "url": "https://www.haman.go.kr/06798/06818.web?gcode=6219&idx=17218482&amode=view&",
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
