@@ -90,6 +90,26 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612140031",
+      "category": "문학작품",
+      "title": "『수필가』 2027년 봄호 신인등단 작품 공모전",
+      "organizer": "주식회사 수필가",
+      "target": [
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-15",
+      "endDate": "2027-01-15",
+      "genres": [
+        "수필"
+      ],
+      "prize": "상금(총상금 : 120만원 / 1위 : 30만원)",
+      "url": "http://blog.naver.com/PostView.naver?blogId=soophilgah&logNo=224515992599&categoryNo=17&parentCategoryNo=17&from=thumbnailList",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
       "id": "ck-202612040009",
       "category": "문학작품",
       "title": "키위 제1회 웹소설 공모전 「당신의 이야기를 연재하세요」",
@@ -266,29 +286,6 @@
       ],
       "prize": "상금(총상금 : 2,250만원 / 1위 : 300만원)",
       "url": "http://www.positive.co.kr/blog/details/21?id=518",
-      "source": "공모전코리아",
-      "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-04"
-    },
-    {
-      "id": "ck-202611300027",
-      "category": "문학작품",
-      "title": "제2회 그린스테이지 희곡 공모전",
-      "organizer": "서강대학교 커뮤니케이션센터, 나르샤재단",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2027-03-02",
-      "endDate": "2027-03-31",
-      "genres": [
-        "희곡·시나리오"
-      ],
-      "prize": "상금(총상금 : 400만원 / 1위 : 400만원)",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611300027",
       "source": "공모전코리아",
       "addedAt": "2026-12-04",
       "updatedAt": "2026-12-04"
@@ -721,28 +718,6 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "id": "ck-202610080009",
-      "category": "문학작품",
-      "title": "제28회 문학축제-'한양의시선'(구 시 이어짓기대회)",
-      "organizer": "한양대학교 ERICA/ERICA학술정보관",
-      "target": [
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-12",
-      "endDate": "2026-11-15",
-      "genres": [
-        "시"
-      ],
-      "prize": "상금(총상금 : 860만원 / 1위 : 200만원)",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202610080009",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202610080008",
       "category": "문학작품",
       "title": "2027 경상일보 신춘문예",
@@ -928,29 +903,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202609040010",
-      "category": "문학작품",
-      "title": "2026 정선 국가문화유산 전국 디카시 공모전",
-      "organizer": "강원도민일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-01",
-      "endDate": "2026-11-15",
-      "genres": [
-        "시"
-      ],
-      "prize": "상금+상품(총상금 : 900만원 / 1위 : 300만원 / 상장 )",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202609040010",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202609020053",
       "category": "문학작품",
       "title": "2026 GoodNovel 웹소설 공모전 《금단의 사랑》",
@@ -1106,6 +1058,29 @@
       "source": "위비티",
       "addedAt": "2026-12-04",
       "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "wv-112620",
+      "category": "문학작품",
+      "title": "제2회 그린스테이지 희곡 공모전",
+      "organizer": "서강대학교 커뮤니케이션센터",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2027-03-02",
+      "endDate": "2027-03-31",
+      "genres": [
+        "희곡·시나리오"
+      ],
+      "prize": "1등 400만원 / 총 상금 1천만원이하",
+      "url": "https://culture.sogang.ac.kr/bbs/culture/4315/425415/artclView.do?layout=unknown",
+      "source": "위비티",
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
     },
     {
       "id": "wv-112542",
@@ -1385,29 +1360,6 @@
       "source": "위비티",
       "addedAt": "2026-11-14",
       "updatedAt": "2026-11-14"
-    },
-    {
-      "id": "wv-112216",
-      "category": "문학작품",
-      "title": "웅진식품 50주년 기념 문학공모전",
-      "organizer": "웅진식품",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-29",
-      "endDate": "2026-11-15",
-      "genres": [
-        "시"
-      ],
-      "prize": "1등 50만원 / 총 상금 1천만원이하",
-      "url": "https://www.instagram.com/p/DfD3tsAgU4h/",
-      "source": "위비티",
-      "addedAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
     },
     {
       "id": "wv-112182",
