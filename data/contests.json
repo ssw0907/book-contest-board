@@ -946,6 +946,31 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-112871",
+      "category": "문학작품",
+      "title": "제21회 쿨투라 신인상 모집",
+      "organizer": "쿨투라",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-05",
+      "genres": [
+        "시",
+        "소설",
+        "동화"
+      ],
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://www.cultura.co.kr/bbs/view.html?idxno=199",
+      "source": "위비티",
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
       "id": "wv-112840",
       "category": "문학작품",
       "title": "계란공룡 동화 리메이크 스토리 공모전",
