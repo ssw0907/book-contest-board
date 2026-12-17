@@ -291,6 +291,29 @@
       "updatedAt": "2026-12-04"
     },
     {
+      "id": "ck-202611300027",
+      "category": "문학작품",
+      "title": "제2회 그린스테이지 희곡 공모전",
+      "organizer": "서강대학교 커뮤니케이션센터, 나르샤재단",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2027-03-02",
+      "endDate": "2027-03-31",
+      "genres": [
+        "희곡·시나리오"
+      ],
+      "prize": "상금(총상금 : 400만원 / 1위 : 400만원)",
+      "url": "http://tinyurl.com/5bxe4rrv",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
       "id": "ck-202611260001",
       "category": "문학작품",
       "title": "2027년 사단법인 한국극작가협회 신춘문예",
@@ -1083,29 +1106,6 @@
       "source": "위비티",
       "addedAt": "2026-12-04",
       "updatedAt": "2026-12-10"
-    },
-    {
-      "id": "wv-112620",
-      "category": "문학작품",
-      "title": "제2회 그린스테이지 희곡 공모전",
-      "organizer": "서강대학교 커뮤니케이션센터",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2027-03-02",
-      "endDate": "2027-03-31",
-      "genres": [
-        "희곡·시나리오"
-      ],
-      "prize": "1등 400만원 / 총 상금 1천만원이하",
-      "url": "https://culture.sogang.ac.kr/bbs/culture/4315/425415/artclView.do?layout=unknown",
-      "source": "위비티",
-      "addedAt": "2026-12-16",
-      "updatedAt": "2026-12-16"
     },
     {
       "id": "wv-112542",
