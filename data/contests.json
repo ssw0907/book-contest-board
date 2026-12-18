@@ -90,6 +90,29 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612160050",
+      "category": "문학작품",
+      "title": "2027년 1월 시인투데이 월간 작품상·신인상 공모",
+      "organizer": "한국문예미디어/한국문예미디어",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-20",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "상장 및 소정의 원고료, 기타 특전",
+      "url": "http://www.poetnews.com/",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
+    },
+    {
       "id": "ck-202612140031",
       "category": "문학작품",
       "title": "『수필가』 2027년 봄호 신인등단 작품 공모전",
@@ -396,28 +419,6 @@
       "source": "공모전코리아",
       "addedAt": "2026-11-17",
       "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "ck-202611120026",
-      "category": "문학작품",
-      "title": "[기간연장] 2026 부산 해양문학 공모전 - 청소년부 이벤트 「해양 톡톡 짧은 글쓰기」",
-      "organizer": "한국해양진흥공사, 부산일보/-",
-      "target": [
-        "초등",
-        "중등",
-        "고등"
-      ],
-      "region": "부산",
-      "startDate": "2026-11-04",
-      "endDate": "2026-11-17",
-      "genres": [
-        "시"
-      ],
-      "prize": "상금(총상금 : 200만원 / 1위 : 1만원)",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611120026",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-17",
-      "updatedAt": "2026-11-26"
     },
     {
       "id": "ck-202611100062",
@@ -969,6 +970,26 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-112972",
+      "category": "문학작품",
+      "title": "제25회 시작신인상 공모전",
+      "organizer": "(주)천년의시작",
+      "target": [
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-10",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 100만원 / 총 상금 1천만원이하",
+      "url": "https://www.wevity.com/index.php?c=find&s=1&gbn=view&ix=112972",
+      "source": "위비티",
+      "addedAt": "2026-12-18",
+      "updatedAt": "2026-12-18"
+    },
+    {
       "id": "wv-112871",
       "category": "문학작품",
       "title": "제21회 쿨투라 신인상 모집",
@@ -1154,30 +1175,6 @@
       "source": "위비티",
       "addedAt": "2026-11-17",
       "updatedAt": "2026-11-17"
-    },
-    {
-      "id": "wv-111856",
-      "category": "문학작품",
-      "title": "2027 광남일보 한국문학대상",
-      "organizer": "광남일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-22",
-      "endDate": "2026-12-17",
-      "genres": [
-        "소설",
-        "동화"
-      ],
-      "prize": "1등 200만원 / 총 상금 1천만원이하",
-      "url": "http://www.gwangnam.co.kr/article.php?aid=1792576020549531120",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
     },
     {
       "id": "wv-111333",
@@ -1765,6 +1762,30 @@
       ],
       "prize": "1등 1,000만원 / 총 상금 3천만원~1천만원",
       "url": "https://www.finomy.com/news/articleView.html?idxno=264548",
+      "source": "위비티",
+      "addedAt": "2026-11-02",
+      "updatedAt": "2026-11-02"
+    },
+    {
+      "id": "wv-111856",
+      "category": "문학작품",
+      "title": "2027 광남일보 한국문학대상",
+      "organizer": "광남일보",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-10-22",
+      "endDate": "2026-12-17",
+      "genres": [
+        "소설",
+        "동화"
+      ],
+      "prize": "1등 200만원 / 총 상금 1천만원이하",
+      "url": "http://www.gwangnam.co.kr/article.php?aid=1792576020549531120",
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
