@@ -90,6 +90,29 @@
       "updatedAt": "2026-11-02"
     },
     {
+      "id": "ck-202612130006",
+      "category": "문학작품",
+      "title": "계란공룡 동화 리메이크 스토리 공모전",
+      "organizer": "계란공룡",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-15",
+      "genres": [
+        "동화"
+      ],
+      "prize": "상품(에어팟 맥스, 모바일 상품권 외 )",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612130006",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
+    },
+    {
       "id": "ck-202612160050",
       "category": "문학작품",
       "title": "2027년 1월 시인투데이 월간 작품상·신인상 공모",
@@ -946,29 +969,6 @@
       "source": "위비티",
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
-    },
-    {
-      "id": "wv-112840",
-      "category": "문학작품",
-      "title": "계란공룡 동화 리메이크 스토리 공모전",
-      "organizer": "계란공룡",
-      "target": [
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-12-11",
-      "endDate": "2027-01-15",
-      "genres": [
-        "시",
-        "동화"
-      ],
-      "prize": "총 상금 다양한 혜택",
-      "url": "https://www.eggdino.site/",
-      "source": "위비티",
-      "addedAt": "2026-12-11",
-      "updatedAt": "2026-12-11"
     },
     {
       "id": "wv-112811",
