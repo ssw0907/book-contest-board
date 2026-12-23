@@ -27,27 +27,6 @@
       "updatedAt": "2026-11-10"
     },
     {
-      "id": "ck-202610140072",
-      "category": "독후감",
-      "title": "2026 광명시 올해의 책 독후감 공모전",
-      "organizer": "광명시도서관",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-14",
-      "endDate": "2026-11-22",
-      "bookRequirement": "지정도서",
-      "prize": "상장 및 광명사랑화폐 또는 온누리 상품권",
-      "url": "http://gmlib.gm.go.kr/front/index.php?g_page=open&m_page=open01&page=1&bb_code=10gu0530q3d0dfb&view=read&wd=85&bvLib=85",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-01",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "wv-112645",
       "category": "독후감",
       "title": "숲속동화문학회 제15회 전국어린이독후감 쓰기 대회",
@@ -88,6 +67,27 @@
       "source": "공모전코리아",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
+    },
+    {
+      "id": "ck-202612220029",
+      "category": "문학작품",
+      "title": "함께 쓰는 기후 웹소설 「소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다」",
+      "organizer": "환경재단",
+      "target": [
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-31",
+      "genres": [
+        "소설"
+      ],
+      "prize": "상금(총상금 : 20만원 / 1위 : 10만원)",
+      "url": "http://earth-event-2026-mbv4.vercel.app/",
+      "source": "공모전코리아",
+      "addedAt": "2026-12-23",
+      "updatedAt": "2026-12-23"
     },
     {
       "id": "ck-202612130006",
