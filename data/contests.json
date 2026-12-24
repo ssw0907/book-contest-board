@@ -926,6 +926,29 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-113030",
+      "category": "문학작품",
+      "title": "Kstory.ai AI 동화책 만들기 공모전",
+      "organizer": "틸론소프트",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-31",
+      "genres": [
+        "동화"
+      ],
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://kstory.ai/event/challenge",
+      "source": "위비티",
+      "addedAt": "2026-12-24",
+      "updatedAt": "2026-12-24"
+    },
+    {
       "id": "wv-112972",
       "category": "문학작품",
       "title": "제25회 시작신인상 공모전",
