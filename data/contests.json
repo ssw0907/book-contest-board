@@ -926,6 +926,29 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-113041",
+      "category": "문학작품",
+      "title": "세종사이버대 문예창작학과 X 고즈넉이엔티 북적북적(BOOK+積) 스토리 공모전",
+      "organizer": "세종사이버대 문예창작학과 X 고즈넉이엔티",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "세종",
+      "startDate": "2026-12-24",
+      "endDate": "2027-01-21",
+      "genres": [
+        "원문 참고"
+      ],
+      "prize": "1등 100만원 / 총 상금 1천만원이하",
+      "url": "https://dept.sjcu.ac.kr/cw/news/notice.do?mode=view&articleNo=141974",
+      "source": "위비티",
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
       "id": "wv-113030",
       "category": "문학작품",
       "title": "Kstory.ai AI 동화책 만들기 공모전",
