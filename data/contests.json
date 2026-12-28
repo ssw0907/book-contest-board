@@ -1180,30 +1180,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "wv-112349",
-      "category": "문학작품",
-      "title": "농민신문 제31회 신춘문예 작품 공모",
-      "organizer": "농민신문",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-04",
-      "endDate": "2026-11-27",
-      "genres": [
-        "시",
-        "소설"
-      ],
-      "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.nongmin.com/article/20261102500603",
-      "source": "위비티",
-      "addedAt": "2026-11-14",
-      "updatedAt": "2026-11-14"
-    },
-    {
       "id": "wv-112305",
       "category": "문학작품",
       "title": "2027 한라일보 신춘문예 공모",
@@ -1313,32 +1289,6 @@
       ],
       "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
       "url": "https://www.yeongnam.com/web/view.php?key=20261106021217549",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "wv-112175",
-      "category": "문학작품",
-      "title": "2027 동아신춘문예",
-      "organizer": "동아일보사",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-06",
-      "endDate": "2026-11-27",
-      "genres": [
-        "시",
-        "소설",
-        "동화",
-        "희곡·시나리오"
-      ],
-      "prize": "1등 3,000만원 / 총 상금 5천만원이상",
-      "url": "https://sinchoon.donga.com/",
       "source": "위비티",
       "addedAt": "2026-11-10",
       "updatedAt": "2026-11-10"
@@ -1652,31 +1602,6 @@
       ],
       "prize": "1등 200만원 / 총 상금 1천만원이하",
       "url": "http://www.gwangnam.co.kr/article.php?aid=1792576020549531120",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
-      "id": "wv-111618",
-      "category": "문학작품",
-      "title": "2027 불교신문 신춘문예 공모",
-      "organizer": "불교신문",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-30",
-      "endDate": "2026-11-27",
-      "genres": [
-        "시",
-        "소설",
-        "동화"
-      ],
-      "prize": "1등 500만원 / 총 상금 3천만원~1천만원",
-      "url": "http://www.ibulgyo.com/news/articleView.html?idxno=443178",
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
