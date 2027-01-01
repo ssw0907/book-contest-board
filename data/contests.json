@@ -835,26 +835,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "ck-202609020053",
-      "category": "문학작품",
-      "title": "2026 GoodNovel 웹소설 공모전 《금단의 사랑》",
-      "organizer": "GoodNovel",
-      "target": [
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-09-01",
-      "endDate": "2026-12-01",
-      "genres": [
-        "소설"
-      ],
-      "prize": "기간 내 조회수 20,000회 달성시 300$ 지급",
-      "url": "http://www.goodnovel.com/contests/the-series/375",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "wv-112687",
       "category": "문학작품",
       "title": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
@@ -901,6 +881,29 @@
       "updatedAt": "2026-11-04"
     },
     {
+      "id": "wv-113142",
+      "category": "문학작품",
+      "title": "한국NGO신문 창사 25주년 기념, 2027년 제11회 신춘문예 시(詩) 공모",
+      "organizer": "한국NGO신문",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-29",
+      "genres": [
+        "시"
+      ],
+      "prize": "1등 200만원 / 총 상금 1천만원이하",
+      "url": "https://www.ngonews.kr/news/articleView.html?idxno=247571",
+      "source": "위비티",
+      "addedAt": "2027-01-01",
+      "updatedAt": "2027-01-01"
+    },
+    {
       "id": "wv-113041",
       "category": "문학작품",
       "title": "세종사이버대 문예창작학과 X 고즈넉이엔티 북적북적(BOOK+積) 스토리 공모전",
@@ -922,29 +925,6 @@
       "source": "위비티",
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
-    },
-    {
-      "id": "wv-113030",
-      "category": "문학작품",
-      "title": "Kstory.ai AI 동화책 만들기 공모전",
-      "organizer": "틸론소프트",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-31",
-      "genres": [
-        "동화"
-      ],
-      "prize": "총 상금 다양한 혜택",
-      "url": "https://kstory.ai/event/challenge",
-      "source": "위비티",
-      "addedAt": "2026-12-24",
-      "updatedAt": "2026-12-24"
     },
     {
       "id": "wv-112972",
@@ -1060,29 +1040,6 @@
       "updatedAt": "2026-12-09"
     },
     {
-      "id": "wv-112542",
-      "category": "문학작품",
-      "title": "2027년도 제8회 미니픽션 신인상 공모",
-      "organizer": "한국미니픽션작가회",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-31",
-      "genres": [
-        "소설"
-      ],
-      "prize": "1등 50만원 / 총 상금 1천만원이하",
-      "url": "https://cafe.daum.net/mini-fiction/SDhW/105",
-      "source": "위비티",
-      "addedAt": "2026-11-27",
-      "updatedAt": "2026-11-27"
-    },
-    {
       "id": "wv-112300",
       "category": "문학작품",
       "title": "제5회 진주남강청소년문학상 현상 공모",
@@ -1134,29 +1091,6 @@
       "updatedAt": "2026-11-02"
     },
     {
-      "id": "wv-111023",
-      "category": "문학작품",
-      "title": "제25회 사계절문학상 공모",
-      "organizer": "사계절출판사",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-03-04",
-      "endDate": "2026-12-31",
-      "genres": [
-        "원문 참고"
-      ],
-      "prize": "1등 2,000만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.sakyejul.net/bbs/m/mcb_data_view.php?type=mcb&ep=ep993587793575e55ff04653&gp=all&item=md7521927669a7ea24b6b98",
-      "source": "위비티",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "wv-109881",
       "category": "문학작품",
       "title": "2027 창비 청소년 문학상 공모",
@@ -1201,6 +1135,52 @@
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
+    },
+    {
+      "id": "wv-113030",
+      "category": "문학작품",
+      "title": "Kstory.ai AI 동화책 만들기 공모전",
+      "organizer": "틸론소프트",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-31",
+      "genres": [
+        "동화"
+      ],
+      "prize": "총 상금 다양한 혜택",
+      "url": "https://kstory.ai/event/challenge",
+      "source": "위비티",
+      "addedAt": "2026-12-24",
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "wv-112542",
+      "category": "문학작품",
+      "title": "2027년도 제8회 미니픽션 신인상 공모",
+      "organizer": "한국미니픽션작가회",
+      "target": [
+        "초등",
+        "중등",
+        "고등",
+        "일반"
+      ],
+      "region": "전국",
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-31",
+      "genres": [
+        "소설"
+      ],
+      "prize": "1등 50만원 / 총 상금 1천만원이하",
+      "url": "https://cafe.daum.net/mini-fiction/SDhW/105",
+      "source": "위비티",
+      "addedAt": "2026-11-27",
+      "updatedAt": "2026-11-27"
     },
     {
       "id": "wv-112305",
@@ -1414,32 +1394,6 @@
       "updatedAt": "2026-11-10"
     },
     {
-      "id": "wv-112062",
-      "category": "문학작품",
-      "title": "2027 경남신문 신춘문예 작품 공모",
-      "organizer": "경남신문",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-03",
-      "endDate": "2026-12-01",
-      "genres": [
-        "시",
-        "수필",
-        "소설",
-        "동화"
-      ],
-      "prize": "1등 300만원 / 총 상금 1천만원이하",
-      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1554253",
-      "source": "위비티",
-      "addedAt": "2026-11-04",
-      "updatedAt": "2026-11-10"
-    },
-    {
       "id": "wv-112061",
       "category": "문학작품",
       "title": "제23회 세계문학상",
@@ -1461,32 +1415,6 @@
       "source": "위비티",
       "addedAt": "2026-11-04",
       "updatedAt": "2026-11-04"
-    },
-    {
-      "id": "wv-112051",
-      "category": "문학작품",
-      "title": "2027 서울신문 신춘문예 공모",
-      "organizer": "서울신문",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-01",
-      "endDate": "2026-12-01",
-      "genres": [
-        "시",
-        "소설",
-        "동화",
-        "희곡·시나리오"
-      ],
-      "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.seoul.co.kr/news/life/culture-news/2026/11/02/20261102001005",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
     },
     {
       "id": "wv-112050",
