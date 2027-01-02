@@ -697,32 +697,6 @@
       "updatedAt": "2026-11-03"
     },
     {
-      "id": "ck-202610080008",
-      "category": "문학작품",
-      "title": "2027 경상일보 신춘문예",
-      "organizer": "경상일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-08",
-      "endDate": "2026-12-02",
-      "genres": [
-        "시",
-        "소설",
-        "동화",
-        "희곡·시나리오"
-      ],
-      "prize": "상금(총상금 : 1,800만원 / 1위 : 500만원)",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202610080008",
-      "source": "공모전코리아",
-      "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-02"
-    },
-    {
       "id": "ck-202610070002",
       "category": "문학작품",
       "title": "2027 제3회 소원문학상",
@@ -1297,56 +1271,6 @@
       "updatedAt": "2026-11-10"
     },
     {
-      "id": "wv-112174",
-      "category": "문학작품",
-      "title": "2027년 조선일보 신춘문예",
-      "organizer": "조선일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-02",
-      "genres": [
-        "시",
-        "소설",
-        "동화",
-        "희곡·시나리오"
-      ],
-      "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.chosun.com/special/announcement/2026/11/06/3ZJE7OBAXFEEDFJAQNLC43HHYA/",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "wv-112172",
-      "category": "문학작품",
-      "title": "2027년 문화일보 신춘문예",
-      "organizer": "문화일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-02",
-      "genres": [
-        "소설",
-        "동화"
-      ],
-      "prize": "1등 300만원 / 총 상금 3천만원~1천만원",
-      "url": "https://www.munhwa.com/article/11629368",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
-    },
-    {
       "id": "wv-112068",
       "category": "문학작품",
       "title": "2027 부산일보 신춘문예",
@@ -1365,30 +1289,6 @@
       ],
       "prize": "1등 700만원 / 총 상금 3천만원~1천만원",
       "url": "https://www.busan.com/view/busan/view.php?code=2026110218292075954",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
-    },
-    {
-      "id": "wv-112067",
-      "category": "문학작품",
-      "title": "2027 경인일보 신춘문예",
-      "organizer": "경인일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-11-02",
-      "endDate": "2026-12-02",
-      "genres": [
-        "시",
-        "소설"
-      ],
-      "prize": "1등 500만원 / 총 상금 1천만원이하",
-      "url": "https://www.kyeongin.com/article/1773942",
       "source": "위비티",
       "addedAt": "2026-11-10",
       "updatedAt": "2026-11-10"
@@ -1486,29 +1386,6 @@
       "source": "위비티",
       "addedAt": "2026-11-02",
       "updatedAt": "2026-11-02"
-    },
-    {
-      "id": "wv-111859",
-      "category": "문학작품",
-      "title": "세계일보 2027 신춘문예 공모",
-      "organizer": "세계일보",
-      "target": [
-        "초등",
-        "중등",
-        "고등",
-        "일반"
-      ],
-      "region": "전국",
-      "startDate": "2026-10-26",
-      "endDate": "2026-12-02",
-      "genres": [
-        "소설"
-      ],
-      "prize": "1등 500만원 / 총 상금 1천만원이하",
-      "url": "https://www.segye.com/newsView/20261025509735",
-      "source": "위비티",
-      "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
     },
     {
       "id": "wv-111856",
